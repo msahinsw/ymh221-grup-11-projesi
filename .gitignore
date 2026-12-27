@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Veri setleri ve model dosyalari (GitHub'a sigmaz, yeniden indirilebilir/egitilebilir)
+datasets/
+runs/
+*.pt
+*.onnx
+*.zip
+*.part
+
+# Ciktilar
+ciktilar/
+*.db
+*.mp4
+
+# Editor / isletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
